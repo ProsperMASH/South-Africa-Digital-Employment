@@ -1,0 +1,22 @@
+Metric,Value
+SA unemployment mean (%),23.9
+SA unemployment median (%),24.69
+SA unemployment standard deviation (pp),6.74
+SA minimum unemployment (%),9.24
+SA maximum unemployment (%),35.0
+SA 25th percentile (%),20.2
+SA 75th percentile (%),27.6
+Largest yearly increase (pp),5.12
+Largest yearly decrease (pp),-6.39
+Latest 5-year moving average (%),34.45
+SA unemployment vs internet-use correlation,0.788
+Cross-country correlation (2017),-0.222
+Regression slope,-0.0595
+Regression intercept,12.03
+Predicted SA unemployment (%),8.82
+SA residual (pp),18.63
+SA unemployment rank,2
+SA internet-use rank,69
+Original array shape,"(50,)"
+Reshaped array shape,"(5, 10)"
+Number of countries,94

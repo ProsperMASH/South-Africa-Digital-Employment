@@ -1,0 +1,95 @@
+country_code,country,unemployment_rate,internet_use_pct
+ALB,Albania,13.7,66.36
+DZA,Algeria,11.709,42.95
+ARG,Argentina,8.35,70.15
+ARM,Armenia,17.8,62.0
+AUS,Australia,5.593,88.24
+AUT,Austria,5.933,84.32
+AZE,Azerbaijan,4.961,78.2
+BHR,Bahrain,4.1,98.0
+BEL,Belgium,7.117,86.52
+BTN,Bhutan,3.138,41.77
+BIH,Bosnia and Herzegovina,20.5,69.33
+BRA,Brazil,12.85,59.68
+BRN,Brunei Darussalam,9.3,75.0
+BGR,Bulgaria,6.23,59.83
+CPV,Cabo Verde,12.2,48.17
+CAN,Canada,6.408,89.84
+CHL,Chile,6.965,66.01
+CHN,China,5.0,53.2
+COL,Colombia,9.675,58.14
+CRI,Costa Rica,9.293,66.03
+HRV,Croatia,12.433,72.7
+CYP,Cyprus,11.05,75.9
+CZE,Czechia,2.89,76.48
+DNK,Denmark,5.825,96.97
+DOM,Dominican Republic,5.509,61.33
+ECU,Ecuador,4.62,54.06
+EGY,"Egypt, Arab Rep.",12.245,39.21
+SLV,El Salvador,7.05,29.0
+EST,Estonia,5.763,87.24
+FIN,Finland,8.825,87.7
+FRA,France,9.417,85.62
+GEO,Georgia,21.6,50.0
+DEU,Germany,3.567,89.65
+GRC,Greece,21.45,69.09
+HND,Honduras,5.528,30.0
+HKG,"Hong Kong SAR, China",3.124,87.3
+HUN,Hungary,4.0,79.26
+ISL,Iceland,3.283,98.24
+IDN,Indonesia,5.5,25.37
+IRN,"Iran, Islamic Rep.",12.075,53.23
+IRL,Ireland,6.767,82.17
+ISR,Israel,4.217,79.78
+ITA,Italy,11.292,61.32
+JAM,Jamaica,11.65,45.0
+JPN,Japan,2.825,92.0
+JOR,Jordan,18.3,62.3
+KAZ,Kazakhstan,4.872,76.8
+KOR,"Korea, Rep.",3.683,92.72
+KGZ,Kyrgyz Republic,6.891,34.5
+LVA,Latvia,8.715,79.89
+LTU,Lithuania,7.073,74.38
+LUX,Luxembourg,5.843,97.49
+MYS,Malaysia,3.425,78.79
+MLT,Malta,4.0,77.29
+MUS,Mauritius,7.1,53.23
+MEX,Mexico,3.42,59.54
+MDA,Moldova,4.125,71.0
+MNG,Mongolia,8.8,22.27
+MAR,Morocco,10.2,58.27
+NLD,Netherlands,5.873,90.41
+NZL,New Zealand,4.75,88.47
+NIC,Nicaragua,3.67,24.57
+NGA,Nigeria,17.462,25.67
+NOR,Norway,4.216,97.3
+PAK,Pakistan,5.832,15.51
+PAN,Panama,6.13,54.0
+PRY,Paraguay,6.086,51.35
+PER,Peru,6.877,45.46
+PHL,Philippines,5.725,55.5
+POL,Poland,4.888,73.3
+PRT,Portugal,9.208,70.42
+ROU,Romania,6.092,59.5
+RUS,Russian Federation,5.2,76.41
+SAU,Saudi Arabia,5.9,73.75
+SRB,Serbia,14.493,67.06
+SYC,Seychelles,3.0,56.51
+SGP,Singapore,2.175,81.0
+SVK,Slovak Republic,8.058,80.48
+SVN,Slovenia,6.575,75.5
+ZAF,South Africa,27.45,54.0
+ESP,Spain,17.225,80.56
+LKA,Sri Lanka,4.2,32.05
+SWE,Sweden,6.783,91.51
+CHE,Switzerland,3.088,89.41
+TWN,"Taiwan, China",3.76,79.75
+THA,Thailand,1.2,47.5
+TUN,Tunisia,15.513,50.88
+TUR,Turkiye,10.918,58.35
+UKR,Ukraine,9.65,52.48
+GBR,United Kingdom,4.45,94.78
+USA,United States,4.358,76.18
+URY,Uruguay,7.925,66.4
+VEN,"Venezuela, RB",27.886,60.0
+VNM,Viet Nam,2.24,46.5

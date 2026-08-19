@@ -1,0 +1,11 @@
+Finding,Explanation
+Average unemployment,The average unemployment rate was 23.90% over the analysed period.
+Highest unemployment,The highest unemployment rate was 35.00% in 2029.
+Lowest unemployment,The lowest unemployment rate was 9.24% in 1980.
+Largest yearly increase,The largest single-year increase was 5.12 percentage points in 2021.
+Largest yearly decrease,The largest single-year decrease was -6.39 percentage points in 1995.
+South Africa correlation,"The relationship between South African unemployment and internet use was strong and positive, with r = 0.788."
+Cross-country correlation,"The 2017 cross-country relationship was weak and negative, with r = -0.222."
+Regression result,The regression equation was: unemployment = -0.0595 × internet_use + 12.03.
+South Africa residual,South Africa's actual unemployment rate was higher than the regression model predicted.
+Array reshaping,"The unemployment array was reshaped from (50,) to (5, 10). This allowed the observations to be grouped into five decades and analysed using axis=1 operations."

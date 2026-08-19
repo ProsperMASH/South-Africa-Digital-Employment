@@ -1,0 +1,82 @@
+
+==============================================================================
+TABLE 1 | SA Unemployment - Descriptive Statistics (1980-2029)
+==============================================================================
+             Metric   Value
+              Count   50.00
+           Mean (%)   23.90
+         Median (%)   24.69
+       Std dev (pp)    6.74
+            Min (%)    9.24
+           Min year 1980.00
+            Max (%)   35.00
+           Max year 2029.00
+25th percentile (%)   20.20
+75th percentile (%)   27.60
+
+==============================================================================
+TABLE 2 | SA Unemployment by Decade
+==============================================================================
+Decade  Mean unemployment (%)  Std dev (pp)  Change vs prior decade (pp)
+ 1980s                  13.92          3.02                          NaN
+ 1990s                  21.34          2.50                         7.42
+ 2000s                  24.70          1.81                         3.36
+ 2010s                  25.97          1.34                         1.28
+ 2020s                  33.55          1.58                         7.58
+
+==============================================================================
+TABLE 3 | Year-over-Year Change & 5-Year Moving Average
+==============================================================================
+                                  Metric   Value
+       Largest single-year increase (pp)    5.12
+                Year of largest increase 2021.00
+       Largest single-year decrease (pp)   -6.39
+                Year of largest decrease 1995.00
+5-year moving average - latest value (%)   34.45
+              Latest moving-average year 2029.00
+
+==============================================================================
+TABLE 4 | SA Unemployment vs Internet Use, 2007-2017
+==============================================================================
+                                                 Metric  Value
+                                 Unemployment, 2007 (%) 23.000
+                                 Unemployment, 2017 (%) 27.400
+                    Unemployment change, 2007-2017 (pp)  4.400
+                                 Internet use, 2007 (%) 10.800
+                                 Internet use, 2017 (%) 54.000
+                    Internet use change, 2007-2017 (pp) 43.200
+Internet use growth relative to unemployment growth (x)  9.700
+             Within-SA trend correlation, r (2007-2017)  0.788
+Note: r is a within-country, over-time correlation - both series trended upward
+over this decade, so a high r does not by itself prove causation.
+
+==============================================================================
+TABLE 5 | Cross-Country Context, 2017 (numerical reference only)
+==============================================================================
+                                       Metric   Value
+                     Countries in 2017 sample 94.0000
+                 Cross-country correlation, r -0.2220
+                             Linear fit slope -0.0595
+                         Linear fit intercept 12.0300
+                   SA actual unemployment (%) 27.4000
+                          SA internet use (%) 54.0000
+   Global-trend predicted SA unemployment (%)  8.8000
+             SA residual vs global trend (pp) 18.6000
+SA unemployment rank (1 = highest, of sample)  2.0000
+SA internet-use rank (1 = highest, of sample) 69.0000
+
+==============================================================================
+TABLE 6 | Consolidated Summary (saved to numerical_summary.csv)
+==============================================================================
+                                   metric  value
+         SA unemployment mean (1980-2029) 23.900
+                      SA unemployment std  6.740
+         SA internet-use mean (2007-2017) 28.550
+                      SA internet-use std 19.160
+        SA internal trend correlation (r)  0.788
+       Cross-country 2017 correlation (r) -0.222
+         SA residual vs global trend (pp) 18.600
+SA unemployment global rank (2017, of 94)  2.000
+SA internet-use global rank (2017, of 94) 69.000
+
+Saved to /home/claude/work/project/scripts/../data/numerical_summary.csv
